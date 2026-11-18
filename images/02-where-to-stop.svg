@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 276" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Where to stop</title>
+<desc id="d">A scale from too few controls to too many. Not far enough: you can't say what a compromised laptop could reach, and you've never seen an alert arrive. The aim: one mistake stays one problem. Too far: people find workarounds, you stop reading alerts, you're afraid to update.</desc>
+<defs><marker id="a-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#0969da"/></marker><marker id="a-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1a7f37"/></marker><marker id="a-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#9a6700"/></marker><marker id="a-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8250df"/></marker><marker id="a-grey" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker><marker id="a-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#cf222e"/></marker></defs>
+<rect x="0" y="0" width="1100" height="276" rx="0" fill="#ffffff"/>
+<text x="20" y="36" font-size="20" fill="#1f2328" font-weight="700">Where to stop</text>
+<line x1="20" y1="76" x2="1078" y2="76" stroke="#57606a" stroke-width="2" marker-end="url(#a-grey)"/>
+<text x="20" y="66" font-size="12" fill="#57606a">fewer controls</text>
+<text x="1080" y="66" font-size="12" fill="#57606a" text-anchor="end">more controls</text>
+<rect x="20" y="96" width="340" height="136" rx="8" fill="#fff8c5" stroke="#9a6700" stroke-width="1.5"/>
+<path d="M20 130V104a8 8 0 0 1 8-8h324a8 8 0 0 1 8 8v26z" fill="#9a6700"/>
+<text x="190.0" y="119" font-size="15" fill="#ffffff" font-weight="700" text-anchor="middle">Not far enough</text>
+<circle cx="37" cy="150" r="2.2" fill="#9a6700"/>
+<text x="47" y="154" font-size="12.5" fill="#1f2328">You can't say what a compromised laptop could</text>
+<text x="47" y="171" font-size="12.5" fill="#1f2328">reach</text>
+<circle cx="37" cy="189" r="2.2" fill="#9a6700"/>
+<text x="47" y="193" font-size="12.5" fill="#1f2328">You've never seen an alert arrive</text>
+<circle cx="37" cy="211" r="2.2" fill="#9a6700"/>
+<text x="47" y="215" font-size="12.5" fill="#1f2328">No backup has ever been restored</text>
+<rect x="380" y="96" width="340" height="136" rx="8" fill="#dafbe1" stroke="#1a7f37" stroke-width="1.5"/>
+<path d="M380 130V104a8 8 0 0 1 8-8h324a8 8 0 0 1 8 8v26z" fill="#1a7f37"/>
+<text x="550.0" y="119" font-size="15" fill="#ffffff" font-weight="700" text-anchor="middle">The aim</text>
+<circle cx="397" cy="150" r="2.2" fill="#1a7f37"/>
+<text x="407" y="154" font-size="12.5" fill="#1f2328">One mistake or one compromised device stays one</text>
+<text x="407" y="171" font-size="12.5" fill="#1f2328">problem</text>
+<circle cx="397" cy="189" r="2.2" fill="#1a7f37"/>
+<text x="407" y="193" font-size="12.5" fill="#1f2328">A few alerts, and every one gets read</text>
+<circle cx="397" cy="211" r="2.2" fill="#1a7f37"/>
+<text x="407" y="215" font-size="12.5" fill="#1f2328">Exceptions decided once and written down</text>
+<rect x="740" y="96" width="340" height="136" rx="8" fill="#fbefff" stroke="#8250df" stroke-width="1.5"/>
+<path d="M740 130V104a8 8 0 0 1 8-8h324a8 8 0 0 1 8 8v26z" fill="#8250df"/>
+<text x="910.0" y="119" font-size="15" fill="#ffffff" font-weight="700" text-anchor="middle">Too far</text>
+<circle cx="757" cy="150" r="2.2" fill="#8250df"/>
+<text x="767" y="154" font-size="12.5" fill="#1f2328">People find workarounds: a phone hotspot for</text>
+<text x="767" y="171" font-size="12.5" fill="#1f2328">the TV</text>
+<circle cx="757" cy="189" r="2.2" fill="#8250df"/>
+<text x="767" y="193" font-size="12.5" fill="#1f2328">You stop reading alerts</text>
+<circle cx="757" cy="211" r="2.2" fill="#8250df"/>
+<text x="767" y="215" font-size="12.5" fill="#1f2328">You're afraid to update anything</text>
+<text x="20" y="258" font-size="12.5" fill="#57606a">Past the middle, each extra control costs the family more than it protects them.</text>
+</svg>

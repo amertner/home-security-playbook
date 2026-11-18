@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 462" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Operating: a rhythm, and a way in and out for every device</title>
+<desc id="d">Top: six recurring jobs, from handling each alert the same day to a yearly rebuild walk-through. Bottom: a device's life in three stages. Add: right network, default password changed, recorded. Run: updates, reviews and tests. Remove: signed out, wiped, trust and references removed.</desc>
+<defs><marker id="a-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#0969da"/></marker><marker id="a-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1a7f37"/></marker><marker id="a-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#9a6700"/></marker><marker id="a-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8250df"/></marker><marker id="a-grey" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker><marker id="a-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#cf222e"/></marker></defs>
+<rect x="0" y="0" width="1100" height="462" rx="0" fill="#ffffff"/>
+<text x="20" y="36" font-size="20" fill="#1f2328" font-weight="700">Operating: a rhythm, and a way in and out for every device</text>
+<text x="20" y="72" font-size="11" fill="#57606a" font-weight="700">THE RHYTHM</text>
+<rect x="20" y="84" width="170" height="88" rx="6" fill="#ffebe9" stroke="#cf222e" stroke-width="1.5"/>
+<text x="32" y="108" font-size="14" fill="#1f2328" font-weight="700">Each alert</text>
+<text x="32" y="128" font-size="12" fill="#424a53">Explained, fixed or tuned</text>
+<text x="32" y="144" font-size="12" fill="#424a53">the same day</text>
+<rect x="198" y="84" width="170" height="88" rx="6" fill="#fff8c5" stroke="#9a6700" stroke-width="1.5"/>
+<text x="210" y="108" font-size="14" fill="#1f2328" font-weight="700">After an update</text>
+<text x="210" y="128" font-size="12" fill="#424a53">Snapshot, diff, release</text>
+<text x="210" y="144" font-size="12" fill="#424a53">notes</text>
+<rect x="376" y="84" width="170" height="88" rx="6" fill="#ddf4ff" stroke="#0969da" stroke-width="1.5"/>
+<text x="388" y="108" font-size="14" fill="#1f2328" font-weight="700">Weekly</text>
+<text x="388" y="128" font-size="12" fill="#424a53">Container updates;</text>
+<text x="388" y="144" font-size="12" fill="#424a53">heartbeats green</text>
+<rect x="554" y="84" width="170" height="88" rx="6" fill="#ddf4ff" stroke="#0969da" stroke-width="1.5"/>
+<text x="566" y="108" font-size="14" fill="#1f2328" font-weight="700">Monthly</text>
+<text x="566" y="128" font-size="12" fill="#424a53">Logs, client list, free</text>
+<text x="566" y="144" font-size="12" fill="#424a53">space</text>
+<rect x="732" y="84" width="170" height="88" rx="6" fill="#ddf4ff" stroke="#0969da" stroke-width="1.5"/>
+<text x="744" y="108" font-size="14" fill="#1f2328" font-weight="700">Quarterly</text>
+<text x="744" y="128" font-size="12" fill="#424a53">Fire every alarm, test a</text>
+<text x="744" y="144" font-size="12" fill="#424a53">restore, prune</text>
+<rect x="910" y="84" width="170" height="88" rx="6" fill="#ddf4ff" stroke="#0969da" stroke-width="1.5"/>
+<text x="922" y="108" font-size="14" fill="#1f2328" font-weight="700">Yearly</text>
+<text x="922" y="128" font-size="12" fill="#424a53">Rebuild walk-through,</text>
+<text x="922" y="144" font-size="12" fill="#424a53">outside scan</text>
+<text x="20" y="208" font-size="11" fill="#57606a" font-weight="700">A DEVICE'S LIFE</text>
+<rect x="20" y="220" width="340" height="190" rx="8" fill="#dafbe1" stroke="#1a7f37" stroke-width="1.5"/>
+<path d="M20 254V228a8 8 0 0 1 8-8h324a8 8 0 0 1 8 8v26z" fill="#1a7f37"/>
+<text x="190.0" y="243" font-size="15" fill="#ffffff" font-weight="700" text-anchor="middle">Add</text>
+<circle cx="37" cy="274" r="2.2" fill="#1a7f37"/>
+<text x="47" y="278" font-size="12.5" fill="#1f2328">Network chosen from what it is; IoT when in</text>
+<text x="47" y="295" font-size="12.5" fill="#1f2328">doubt</text>
+<circle cx="37" cy="313" r="2.2" fill="#1a7f37"/>
+<text x="47" y="317" font-size="12.5" fill="#1f2328">Default password changed, firmware updated</text>
+<circle cx="37" cy="335" r="2.2" fill="#1a7f37"/>
+<text x="47" y="339" font-size="12.5" fill="#1f2328">A row in the inventory, a name in the client</text>
+<text x="47" y="356" font-size="12.5" fill="#1f2328">list</text>
+<circle cx="37" cy="374" r="2.2" fill="#1a7f37"/>
+<text x="47" y="378" font-size="12.5" fill="#1f2328">Allow rules only for what proves to be broken</text>
+<line x1="362" y1="315" x2="377" y2="315" stroke="#57606a" stroke-width="3" marker-end="url(#a-grey)"/>
+<rect x="380" y="220" width="340" height="190" rx="8" fill="#ddf4ff" stroke="#0969da" stroke-width="1.5"/>
+<path d="M380 254V228a8 8 0 0 1 8-8h324a8 8 0 0 1 8 8v26z" fill="#0969da"/>
+<text x="550.0" y="243" font-size="15" fill="#ffffff" font-weight="700" text-anchor="middle">Run</text>
+<circle cx="397" cy="274" r="2.2" fill="#0969da"/>
+<text x="407" y="278" font-size="12.5" fill="#1f2328">Updates install by themselves</text>
+<circle cx="397" cy="296" r="2.2" fill="#0969da"/>
+<text x="407" y="300" font-size="12.5" fill="#1f2328">It shows up as expected in the monthly review</text>
+<circle cx="397" cy="318" r="2.2" fill="#0969da"/>
+<text x="407" y="322" font-size="12.5" fill="#1f2328">Its backup and its alarms are in the quarterly</text>
+<text x="407" y="339" font-size="12.5" fill="#1f2328">tests</text>
+<line x1="722" y1="315" x2="737" y2="315" stroke="#57606a" stroke-width="3" marker-end="url(#a-grey)"/>
+<rect x="740" y="220" width="340" height="190" rx="8" fill="#ffebe9" stroke="#cf222e" stroke-width="1.5"/>
+<path d="M740 254V228a8 8 0 0 1 8-8h324a8 8 0 0 1 8 8v26z" fill="#cf222e"/>
+<text x="910.0" y="243" font-size="15" fill="#ffffff" font-weight="700" text-anchor="middle">Remove</text>
+<circle cx="757" cy="274" r="2.2" fill="#cf222e"/>
+<text x="767" y="278" font-size="12.5" fill="#1f2328">Signed out of every account, then wiped</text>
+<circle cx="757" cy="296" r="2.2" fill="#cf222e"/>
+<text x="767" y="300" font-size="12.5" fill="#1f2328">Trust removed: tailnet, keys, shares, tokens</text>
+<circle cx="757" cy="318" r="2.2" fill="#cf222e"/>
+<text x="767" y="322" font-size="12.5" fill="#1f2328">References removed: rules, reservations, ports</text>
+<circle cx="757" cy="340" r="2.2" fill="#cf222e"/>
+<text x="767" y="344" font-size="12.5" fill="#1f2328">Inventory and CLAUDE.md updated</text>
+<text x="20" y="444" font-size="12.5" fill="#57606a">Removal is the step most often skipped: a device you no longer own that is still signed in is an open door.</text>
+</svg>

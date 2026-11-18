@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 520" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">The risk of doing nothing</title>
+<desc id="d">On a flat network a single compromised device can reach the NAS shares, backups, cameras, gateway login, other computers and smart devices. Threats ranked by likelihood: malware on a computer, stolen accounts, a compromised smart device, mistakes, supply chain and AI agents, the internet directly, physical access and guests.</desc>
+<defs><marker id="a-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#0969da"/></marker><marker id="a-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1a7f37"/></marker><marker id="a-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#9a6700"/></marker><marker id="a-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8250df"/></marker><marker id="a-grey" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker><marker id="a-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#cf222e"/></marker></defs>
+<rect x="0" y="0" width="1100" height="520" rx="0" fill="#ffffff"/>
+<text x="20" y="36" font-size="20" fill="#1f2328" font-weight="700">The risk of doing nothing</text>
+<text x="20" y="70" font-size="14" fill="#1f2328" font-weight="700">A flat network: one compromised device reaches everything</text>
+<rect x="20" y="84" width="540" height="392" rx="8" fill="#ffebe9" stroke="#cf222e" stroke-width="1.5"/>
+<line x1="228.75" y1="252" x2="115" y2="154" stroke="#cf222e" stroke-width="2.5" marker-end="url(#a-red)"/>
+<rect x="40" y="104" width="150" height="44" rx="6" fill="#ffffff" stroke="#57606a" stroke-width="1.5"/>
+<text x="115" y="131" font-size="13.5" fill="#1f2328" font-weight="600" text-anchor="middle">NAS shares</text>
+<line x1="290.0" y1="252" x2="290" y2="154" stroke="#cf222e" stroke-width="2.5" marker-end="url(#a-red)"/>
+<rect x="215" y="104" width="150" height="44" rx="6" fill="#ffffff" stroke="#57606a" stroke-width="1.5"/>
+<text x="290" y="131" font-size="13.5" fill="#1f2328" font-weight="600" text-anchor="middle">Backups</text>
+<line x1="351.25" y1="252" x2="465" y2="154" stroke="#cf222e" stroke-width="2.5" marker-end="url(#a-red)"/>
+<rect x="390" y="104" width="150" height="44" rx="6" fill="#ffffff" stroke="#57606a" stroke-width="1.5"/>
+<text x="465" y="131" font-size="13.5" fill="#1f2328" font-weight="600" text-anchor="middle">Cameras</text>
+<line x1="228.75" y1="308" x2="115" y2="406" stroke="#cf222e" stroke-width="2.5" marker-end="url(#a-red)"/>
+<rect x="40" y="412" width="150" height="44" rx="6" fill="#ffffff" stroke="#57606a" stroke-width="1.5"/>
+<text x="115" y="439" font-size="13.5" fill="#1f2328" font-weight="600" text-anchor="middle">Gateway login</text>
+<line x1="290.0" y1="308" x2="290" y2="406" stroke="#cf222e" stroke-width="2.5" marker-end="url(#a-red)"/>
+<rect x="215" y="412" width="150" height="44" rx="6" fill="#ffffff" stroke="#57606a" stroke-width="1.5"/>
+<text x="290" y="439" font-size="13.5" fill="#1f2328" font-weight="600" text-anchor="middle">Other computers</text>
+<line x1="351.25" y1="308" x2="465" y2="406" stroke="#cf222e" stroke-width="2.5" marker-end="url(#a-red)"/>
+<rect x="390" y="412" width="150" height="44" rx="6" fill="#ffffff" stroke="#57606a" stroke-width="1.5"/>
+<text x="465" y="439" font-size="13.5" fill="#1f2328" font-weight="600" text-anchor="middle">Smart devices</text>
+<rect x="205" y="252" width="170" height="56" rx="8" fill="#cf222e"/>
+<text x="290" y="276" font-size="14" fill="#ffffff" font-weight="700" text-anchor="middle">Compromised laptop</text>
+<text x="290" y="295" font-size="12" fill="#ffffff" text-anchor="middle">or plug, or camera, or guest</text>
+<text x="600" y="70" font-size="14" fill="#1f2328" font-weight="700">What goes wrong, most likely first</text>
+<rect x="600" y="84" width="480" height="48" rx="6" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<circle cx="626" cy="108" r="14" fill="#cf222e"/>
+<text x="626" y="113" font-size="14" fill="#ffffff" font-weight="700" text-anchor="middle">1</text>
+<text x="652" y="105" font-size="13.5" fill="#1f2328" font-weight="700">Malware on a computer</text>
+<text x="652" y="122" font-size="12" fill="#424a53">a download, a game mod, a browser extension</text>
+<rect x="600" y="140" width="480" height="48" rx="6" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<circle cx="626" cy="164" r="14" fill="#cf222e"/>
+<text x="626" y="169" font-size="14" fill="#ffffff" font-weight="700" text-anchor="middle">2</text>
+<text x="652" y="161" font-size="13.5" fill="#1f2328" font-weight="700">Stolen or phished accounts</text>
+<text x="652" y="178" font-size="12" fill="#424a53">a reused password, a fake login page</text>
+<rect x="600" y="196" width="480" height="48" rx="6" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<circle cx="626" cy="220" r="14" fill="#9a6700"/>
+<text x="626" y="225" font-size="14" fill="#ffffff" font-weight="700" text-anchor="middle">3</text>
+<text x="652" y="217" font-size="13.5" fill="#1f2328" font-weight="700">A compromised smart device</text>
+<text x="652" y="234" font-size="12" fill="#424a53">unpatched firmware, a breach at the vendor</text>
+<rect x="600" y="252" width="480" height="48" rx="6" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<circle cx="626" cy="276" r="14" fill="#9a6700"/>
+<text x="626" y="281" font-size="14" fill="#ffffff" font-weight="700" text-anchor="middle">4</text>
+<text x="652" y="273" font-size="13.5" fill="#1f2328" font-weight="700">Mistakes and bad data</text>
+<text x="652" y="290" font-size="12" fill="#424a53">a sync client or script deletes the wrong thing</text>
+<rect x="600" y="308" width="480" height="48" rx="6" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<circle cx="626" cy="332" r="14" fill="#9a6700"/>
+<text x="626" y="337" font-size="14" fill="#ffffff" font-weight="700" text-anchor="middle">5</text>
+<text x="652" y="329" font-size="13.5" fill="#1f2328" font-weight="700">Supply chain and AI agents</text>
+<text x="652" y="346" font-size="12" fill="#424a53">a poisoned update, an injected instruction</text>
+<rect x="600" y="364" width="480" height="48" rx="6" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<circle cx="626" cy="388" r="14" fill="#57606a"/>
+<text x="626" y="393" font-size="14" fill="#ffffff" font-weight="700" text-anchor="middle">6</text>
+<text x="652" y="385" font-size="13.5" fill="#1f2328" font-weight="700">The internet, directly</text>
+<text x="652" y="402" font-size="12" fill="#424a53">port forwards, UPnP, an exposed login</text>
+<rect x="600" y="420" width="480" height="48" rx="6" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<circle cx="626" cy="444" r="14" fill="#57606a"/>
+<text x="626" y="449" font-size="14" fill="#ffffff" font-weight="700" text-anchor="middle">7</text>
+<text x="652" y="441" font-size="13.5" fill="#1f2328" font-weight="700">Physical and guests</text>
+<text x="652" y="458" font-size="12" fill="#424a53">a visitor's laptop, a spare wall port</text>
+<text x="20" y="502" font-size="12.5" fill="#57606a">The internet is the threat people plan for. The likely problems start inside, on a device or account you already trust.</text>
+</svg>

@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 506" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Device isolation on UniFi takes two settings</title>
+<desc id="d">Two panels showing four IoT devices: two on one access point, one on a second access point and one wired. With only the Wi-Fi setting, Plug A is blocked from Plug B on the same access point but can still reach the TV on the other access point and the wired printer. With the network-level setting added, all three are blocked.</desc>
+<defs><marker id="a-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#0969da"/></marker><marker id="a-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1a7f37"/></marker><marker id="a-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#9a6700"/></marker><marker id="a-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8250df"/></marker><marker id="a-grey" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker><marker id="a-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#cf222e"/></marker></defs>
+<rect x="0" y="0" width="1100" height="506" rx="0" fill="#ffffff"/>
+<text x="20" y="36" font-size="20" fill="#1f2328" font-weight="700">Device isolation on UniFi takes two settings</text>
+<rect x="20" y="60" width="510" height="406" rx="8" fill="#f6f8fa" stroke="#57606a" stroke-width="1.5"/>
+<text x="40" y="88" font-size="14" fill="#1f2328" font-weight="700">Wi-Fi setting alone: Client Device Isolation</text>
+<rect x="50" y="108" width="210" height="38" rx="6" fill="#24292f"/>
+<text x="155.0" y="132" font-size="12.5" fill="#ffffff" font-weight="600" text-anchor="middle">Access point 1</text>
+<rect x="290" y="108" width="100" height="38" rx="6" fill="#24292f"/>
+<text x="340.0" y="132" font-size="12.5" fill="#ffffff" font-weight="600" text-anchor="middle">Access point 2</text>
+<rect x="410" y="108" width="100" height="38" rx="6" fill="#24292f"/>
+<text x="460.0" y="132" font-size="12.5" fill="#ffffff" font-weight="600" text-anchor="middle">Switch port</text>
+<line x1="100" y1="146" x2="100" y2="196" stroke="#57606a" stroke-width="1.5"/>
+<rect x="50" y="196" width="100" height="40" rx="6" fill="#ffffff" stroke="#9a6700" stroke-width="2"/>
+<text x="100" y="221" font-size="13" fill="#1f2328" font-weight="600" text-anchor="middle">Plug A</text>
+<line x1="210" y1="146" x2="210" y2="196" stroke="#57606a" stroke-width="1.5"/>
+<rect x="160" y="196" width="100" height="40" rx="6" fill="#ffffff" stroke="#57606a" stroke-width="1.5"/>
+<text x="210" y="221" font-size="13" fill="#1f2328" font-weight="600" text-anchor="middle">Plug B</text>
+<line x1="340" y1="146" x2="340" y2="196" stroke="#57606a" stroke-width="1.5"/>
+<rect x="290" y="196" width="100" height="40" rx="6" fill="#ffffff" stroke="#57606a" stroke-width="1.5"/>
+<text x="340" y="221" font-size="13" fill="#1f2328" font-weight="600" text-anchor="middle">TV C</text>
+<line x1="460" y1="146" x2="460" y2="196" stroke="#57606a" stroke-width="1.5"/>
+<rect x="410" y="196" width="100" height="40" rx="6" fill="#ffffff" stroke="#57606a" stroke-width="1.5"/>
+<text x="460" y="221" font-size="13" fill="#1f2328" font-weight="600" text-anchor="middle">Printer D</text>
+<path d="M100 238 C100 307.0 210 307.0 210 242" fill="none" stroke="#8c959f" stroke-width="2.5" stroke-dasharray="5 5"/>
+<rect x="124.9" y="277.52" width="60.199999999999996" height="20" rx="10" fill="#ffffff" stroke="#8c959f" stroke-width="1"/>
+<text x="155.0" y="292.02" font-size="11.5" fill="#57606a" font-weight="600" text-anchor="middle">blocked</text>
+<path d="M106 238 C106 373.0 340 373.0 340 242" fill="none" stroke="#cf222e" stroke-width="2.5" marker-end="url(#a-red)"/>
+<rect x="163.5" y="326.8" width="113.0" height="20" rx="10" fill="#ffffff" stroke="#cf222e" stroke-width="1"/>
+<text x="220.0" y="341.3" font-size="11.5" fill="#cf222e" font-weight="600" text-anchor="middle">still reachable</text>
+<path d="M112 238 C112 439.0 460 439.0 460 242" fill="none" stroke="#cf222e" stroke-width="2.5" marker-end="url(#a-red)"/>
+<rect x="223.5" y="376.08000000000004" width="113.0" height="20" rx="10" fill="#ffffff" stroke="#cf222e" stroke-width="1"/>
+<text x="280.0" y="390.58000000000004" font-size="11.5" fill="#cf222e" font-weight="600" text-anchor="middle">still reachable</text>
+<text x="40" y="432" font-size="12.5" fill="#424a53">Blocks clients on the same access point. Everything else on the network is</text>
+<text x="40" y="449" font-size="12.5" fill="#424a53">still reachable.</text>
+<rect x="570" y="60" width="510" height="406" rx="8" fill="#f6f8fa" stroke="#57606a" stroke-width="1.5"/>
+<text x="590" y="88" font-size="14" fill="#1f2328" font-weight="700">Plus the network setting: Device Isolation (ACL)</text>
+<rect x="600" y="108" width="210" height="38" rx="6" fill="#24292f"/>
+<text x="705.0" y="132" font-size="12.5" fill="#ffffff" font-weight="600" text-anchor="middle">Access point 1</text>
+<rect x="840" y="108" width="100" height="38" rx="6" fill="#24292f"/>
+<text x="890.0" y="132" font-size="12.5" fill="#ffffff" font-weight="600" text-anchor="middle">Access point 2</text>
+<rect x="960" y="108" width="100" height="38" rx="6" fill="#24292f"/>
+<text x="1010.0" y="132" font-size="12.5" fill="#ffffff" font-weight="600" text-anchor="middle">Switch port</text>
+<line x1="650" y1="146" x2="650" y2="196" stroke="#57606a" stroke-width="1.5"/>
+<rect x="600" y="196" width="100" height="40" rx="6" fill="#ffffff" stroke="#9a6700" stroke-width="2"/>
+<text x="650" y="221" font-size="13" fill="#1f2328" font-weight="600" text-anchor="middle">Plug A</text>
+<line x1="760" y1="146" x2="760" y2="196" stroke="#57606a" stroke-width="1.5"/>
+<rect x="710" y="196" width="100" height="40" rx="6" fill="#ffffff" stroke="#57606a" stroke-width="1.5"/>
+<text x="760" y="221" font-size="13" fill="#1f2328" font-weight="600" text-anchor="middle">Plug B</text>
+<line x1="890" y1="146" x2="890" y2="196" stroke="#57606a" stroke-width="1.5"/>
+<rect x="840" y="196" width="100" height="40" rx="6" fill="#ffffff" stroke="#57606a" stroke-width="1.5"/>
+<text x="890" y="221" font-size="13" fill="#1f2328" font-weight="600" text-anchor="middle">TV C</text>
+<line x1="1010" y1="146" x2="1010" y2="196" stroke="#57606a" stroke-width="1.5"/>
+<rect x="960" y="196" width="100" height="40" rx="6" fill="#ffffff" stroke="#57606a" stroke-width="1.5"/>
+<text x="1010" y="221" font-size="13" fill="#1f2328" font-weight="600" text-anchor="middle">Printer D</text>
+<path d="M650 238 C650 307.0 760 307.0 760 242" fill="none" stroke="#8c959f" stroke-width="2.5" stroke-dasharray="5 5"/>
+<rect x="674.9" y="277.52" width="60.199999999999996" height="20" rx="10" fill="#ffffff" stroke="#8c959f" stroke-width="1"/>
+<text x="705.0" y="292.02" font-size="11.5" fill="#57606a" font-weight="600" text-anchor="middle">blocked</text>
+<path d="M656 238 C656 373.0 890 373.0 890 242" fill="none" stroke="#8c959f" stroke-width="2.5" stroke-dasharray="5 5"/>
+<rect x="739.9" y="326.8" width="60.199999999999996" height="20" rx="10" fill="#ffffff" stroke="#8c959f" stroke-width="1"/>
+<text x="770.0" y="341.3" font-size="11.5" fill="#57606a" font-weight="600" text-anchor="middle">blocked</text>
+<path d="M662 238 C662 439.0 1010 439.0 1010 242" fill="none" stroke="#8c959f" stroke-width="2.5" stroke-dasharray="5 5"/>
+<rect x="799.9" y="376.08000000000004" width="60.199999999999996" height="20" rx="10" fill="#ffffff" stroke="#8c959f" stroke-width="1"/>
+<text x="830.0" y="390.58000000000004" font-size="11.5" fill="#57606a" font-weight="600" text-anchor="middle">blocked</text>
+<text x="590" y="432" font-size="12.5" fill="#424a53">Enforced by the switches, so it also covers other access points and wired</text>
+<text x="590" y="449" font-size="12.5" fill="#424a53">devices.</text>
+<text x="20" y="488" font-size="12.5" fill="#57606a">Test it from devices on different access points and from a wired port, not from two phones side by side.</text>
+</svg>

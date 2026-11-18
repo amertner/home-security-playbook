@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 370" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">One change, five steps: Claude prepares, you apply</title>
+<desc id="d">A loop of five steps. Claude reads the current state through read-only accounts and prepares the exact steps. You apply them. Both verify by re-running the snapshot and testing. Claude records the change in git. Claude's access is read-only by construction.</desc>
+<defs><marker id="a-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#0969da"/></marker><marker id="a-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1a7f37"/></marker><marker id="a-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#9a6700"/></marker><marker id="a-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8250df"/></marker><marker id="a-grey" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker><marker id="a-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#cf222e"/></marker></defs>
+<rect x="0" y="0" width="1100" height="370" rx="0" fill="#ffffff"/>
+<text x="20" y="36" font-size="20" fill="#1f2328" font-weight="700">One change, five steps: Claude prepares, you apply</text>
+<rect x="20" y="62" width="196" height="150" rx="6" fill="#ddf4ff" stroke="#0969da" stroke-width="1.5"/>
+<rect x="32" y="74" width="55.599999999999994" height="20" rx="10" fill="#0969da"/>
+<text x="59.8" y="88" font-size="11" fill="#ffffff" font-weight="700" text-anchor="middle">Claude</text>
+<text x="32" y="116" font-size="14" fill="#1f2328" font-weight="700">1 Read</text>
+<text x="32" y="138" font-size="12.5" fill="#424a53">Snapshots and live state,</text>
+<text x="32" y="155" font-size="12.5" fill="#424a53">through read-only accounts</text>
+<line x1="218" y1="137" x2="234" y2="137" stroke="#57606a" stroke-width="3" marker-end="url(#a-grey)"/>
+<rect x="236" y="62" width="196" height="150" rx="6" fill="#ddf4ff" stroke="#0969da" stroke-width="1.5"/>
+<rect x="248" y="74" width="55.599999999999994" height="20" rx="10" fill="#0969da"/>
+<text x="275.8" y="88" font-size="11" fill="#ffffff" font-weight="700" text-anchor="middle">Claude</text>
+<text x="248" y="116" font-size="14" fill="#1f2328" font-weight="700">2 Prepare</text>
+<text x="248" y="138" font-size="12.5" fill="#424a53">Exact steps, what could</text>
+<text x="248" y="155" font-size="12.5" fill="#424a53">break, how to check, how to</text>
+<text x="248" y="172" font-size="12.5" fill="#424a53">roll back</text>
+<line x1="434" y1="137" x2="450" y2="137" stroke="#57606a" stroke-width="3" marker-end="url(#a-grey)"/>
+<rect x="452" y="62" width="196" height="150" rx="6" fill="#dafbe1" stroke="#1a7f37" stroke-width="1.5"/>
+<rect x="464" y="74" width="35.8" height="20" rx="10" fill="#1a7f37"/>
+<text x="481.9" y="88" font-size="11" fill="#ffffff" font-weight="700" text-anchor="middle">You</text>
+<text x="464" y="116" font-size="14" fill="#1f2328" font-weight="700">3 Apply</text>
+<text x="464" y="138" font-size="12.5" fill="#424a53">Firewall, DNS, deletes,</text>
+<text x="464" y="155" font-size="12.5" fill="#424a53">accounts: a person clicks</text>
+<line x1="650" y1="137" x2="666" y2="137" stroke="#57606a" stroke-width="3" marker-end="url(#a-grey)"/>
+<rect x="668" y="62" width="196" height="150" rx="6" fill="#fbefff" stroke="#8250df" stroke-width="1.5"/>
+<rect x="680" y="74" width="42.4" height="20" rx="10" fill="#8250df"/>
+<text x="701.2" y="88" font-size="11" fill="#ffffff" font-weight="700" text-anchor="middle">Both</text>
+<text x="680" y="116" font-size="14" fill="#1f2328" font-weight="700">4 Verify</text>
+<text x="680" y="138" font-size="12.5" fill="#424a53">Re-run the snapshot, read</text>
+<text x="680" y="155" font-size="12.5" fill="#424a53">the diff, test from the</text>
+<text x="680" y="172" font-size="12.5" fill="#424a53">blocked side</text>
+<line x1="866" y1="137" x2="882" y2="137" stroke="#57606a" stroke-width="3" marker-end="url(#a-grey)"/>
+<rect x="884" y="62" width="196" height="150" rx="6" fill="#ddf4ff" stroke="#0969da" stroke-width="1.5"/>
+<rect x="896" y="74" width="55.599999999999994" height="20" rx="10" fill="#0969da"/>
+<text x="923.8" y="88" font-size="11" fill="#ffffff" font-weight="700" text-anchor="middle">Claude</text>
+<text x="896" y="116" font-size="14" fill="#1f2328" font-weight="700">5 Record</text>
+<text x="896" y="138" font-size="12.5" fill="#424a53">Commit what and why; update</text>
+<text x="896" y="155" font-size="12.5" fill="#424a53">CLAUDE.md and the runbook</text>
+<path d="M982 212 V246 H118 V218" fill="none" stroke="#57606a" stroke-width="2.5" stroke-dasharray="6 5" marker-end="url(#a-grey)"/>
+<rect x="470" y="235" width="160" height="22" rx="0" fill="#ffffff"/>
+<text x="550" y="251" font-size="12.5" fill="#57606a" text-anchor="middle">the next change</text>
+<rect x="20" y="280" width="1060" height="46" rx="8" fill="#24292f"/>
+<text x="550" y="308" font-size="12.5" fill="#ffffff" text-anchor="middle">Read-only by construction: a view-only gateway user · a standard SSH user with no admin rights · an MCP server that allows only named operations</text>
+<text x="20" y="352" font-size="12.5" fill="#57606a">The repo is the memory: what was changed, why, and what the config looked like before and after.</text>
+</svg>

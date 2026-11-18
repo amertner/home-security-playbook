@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 500" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Write the matrix first: who may start a connection to whom</title>
+<desc id="d">A grid of five networks against seven destinations. Home may start connections to Servers, IoT and the internet. Servers reach the internet and a few named IoT devices, and only answer Home. IoT and Guest reach the internet only. Cameras reach only their console. Servers, IoT, Cameras and Guest reach the gateway only for DHCP, DNS and NTP.</desc>
+<defs><marker id="a-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#0969da"/></marker><marker id="a-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1a7f37"/></marker><marker id="a-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#9a6700"/></marker><marker id="a-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8250df"/></marker><marker id="a-grey" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker><marker id="a-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#cf222e"/></marker></defs>
+<rect x="0" y="0" width="1100" height="500" rx="0" fill="#ffffff"/>
+<text x="20" y="36" font-size="20" fill="#1f2328" font-weight="700">Write the matrix first: who may start a connection to whom</text>
+<text x="20" y="74" font-size="11" fill="#57606a" font-weight="700">FROM</text>
+<text x="190" y="74" font-size="11" fill="#57606a" font-weight="700">TO: who may start a connection</text>
+<text x="249.0" y="100" font-size="13.5" fill="#1f2328" font-weight="700" text-anchor="middle">Servers</text>
+<text x="375.0" y="100" font-size="13.5" fill="#1f2328" font-weight="700" text-anchor="middle">Home</text>
+<text x="501.0" y="100" font-size="13.5" fill="#1f2328" font-weight="700" text-anchor="middle">IoT</text>
+<text x="627.0" y="100" font-size="13.5" fill="#1f2328" font-weight="700" text-anchor="middle">Cameras</text>
+<text x="753.0" y="100" font-size="13.5" fill="#1f2328" font-weight="700" text-anchor="middle">Guest</text>
+<text x="879.0" y="100" font-size="13.5" fill="#1f2328" font-weight="700" text-anchor="middle">Internet</text>
+<text x="1005.0" y="100" font-size="13.5" fill="#1f2328" font-weight="700" text-anchor="middle">Gateway</text>
+<rect x="20" y="112" width="158" height="54" rx="6" fill="#0969da"/>
+<text x="99" y="145" font-size="14.5" fill="#ffffff" font-weight="700" text-anchor="middle">Servers</text>
+<rect x="190" y="112" width="118" height="54" rx="6" fill="#1a7f37"/>
+<text x="249.0" y="137" font-size="13.5" fill="#ffffff" font-weight="700" text-anchor="middle">Allow</text>
+<text x="249.0" y="155" font-size="11.5" fill="#ffffff" text-anchor="middle">same network</text>
+<rect x="316" y="112" width="118" height="54" rx="6" fill="#eaeef2"/>
+<text x="375.0" y="137" font-size="13.5" fill="#57606a" font-weight="700" text-anchor="middle">Blocked</text>
+<text x="375.0" y="155" font-size="11.5" fill="#57606a" text-anchor="middle">answers only</text>
+<rect x="442" y="112" width="118" height="54" rx="6" fill="#9a6700"/>
+<text x="501.0" y="137" font-size="13.5" fill="#ffffff" font-weight="700" text-anchor="middle">Limited</text>
+<text x="501.0" y="155" font-size="11.5" fill="#ffffff" text-anchor="middle">named devices</text>
+<rect x="568" y="112" width="118" height="54" rx="6" fill="#eaeef2"/>
+<text x="627.0" y="145" font-size="13.5" fill="#57606a" font-weight="700" text-anchor="middle">Blocked</text>
+<rect x="694" y="112" width="118" height="54" rx="6" fill="#eaeef2"/>
+<text x="753.0" y="145" font-size="13.5" fill="#57606a" font-weight="700" text-anchor="middle">Blocked</text>
+<rect x="820" y="112" width="118" height="54" rx="6" fill="#1a7f37"/>
+<text x="879.0" y="145" font-size="13.5" fill="#ffffff" font-weight="700" text-anchor="middle">Allow</text>
+<rect x="946" y="112" width="118" height="54" rx="6" fill="#9a6700"/>
+<text x="1005.0" y="137" font-size="13.5" fill="#ffffff" font-weight="700" text-anchor="middle">Limited</text>
+<text x="1005.0" y="155" font-size="11.5" fill="#ffffff" text-anchor="middle">DHCP, DNS, NTP</text>
+<rect x="20" y="174" width="158" height="54" rx="6" fill="#1a7f37"/>
+<text x="99" y="207" font-size="14.5" fill="#ffffff" font-weight="700" text-anchor="middle">Home</text>
+<rect x="190" y="174" width="118" height="54" rx="6" fill="#1a7f37"/>
+<text x="249.0" y="207" font-size="13.5" fill="#ffffff" font-weight="700" text-anchor="middle">Allow</text>
+<rect x="316" y="174" width="118" height="54" rx="6" fill="#1a7f37"/>
+<text x="375.0" y="199" font-size="13.5" fill="#ffffff" font-weight="700" text-anchor="middle">Allow</text>
+<text x="375.0" y="217" font-size="11.5" fill="#ffffff" text-anchor="middle">same network</text>
+<rect x="442" y="174" width="118" height="54" rx="6" fill="#1a7f37"/>
+<text x="501.0" y="199" font-size="13.5" fill="#ffffff" font-weight="700" text-anchor="middle">Allow</text>
+<text x="501.0" y="217" font-size="11.5" fill="#ffffff" text-anchor="middle">cast, print</text>
+<rect x="568" y="174" width="118" height="54" rx="6" fill="#eaeef2"/>
+<text x="627.0" y="199" font-size="13.5" fill="#57606a" font-weight="700" text-anchor="middle">Blocked</text>
+<text x="627.0" y="217" font-size="11.5" fill="#57606a" text-anchor="middle">via the console</text>
+<rect x="694" y="174" width="118" height="54" rx="6" fill="#eaeef2"/>
+<text x="753.0" y="207" font-size="13.5" fill="#57606a" font-weight="700" text-anchor="middle">Blocked</text>
+<rect x="820" y="174" width="118" height="54" rx="6" fill="#1a7f37"/>
+<text x="879.0" y="207" font-size="13.5" fill="#ffffff" font-weight="700" text-anchor="middle">Allow</text>
+<rect x="946" y="174" width="118" height="54" rx="6" fill="#1a7f37"/>
+<text x="1005.0" y="199" font-size="13.5" fill="#ffffff" font-weight="700" text-anchor="middle">Allow</text>
+<text x="1005.0" y="217" font-size="11.5" fill="#ffffff" text-anchor="middle">admin from here</text>
+<rect x="20" y="236" width="158" height="54" rx="6" fill="#9a6700"/>
+<text x="99" y="269" font-size="14.5" fill="#ffffff" font-weight="700" text-anchor="middle">IoT</text>
+<rect x="190" y="236" width="118" height="54" rx="6" fill="#eaeef2"/>
+<text x="249.0" y="269" font-size="13.5" fill="#57606a" font-weight="700" text-anchor="middle">Blocked</text>
+<rect x="316" y="236" width="118" height="54" rx="6" fill="#eaeef2"/>
+<text x="375.0" y="269" font-size="13.5" fill="#57606a" font-weight="700" text-anchor="middle">Blocked</text>
+<rect x="442" y="236" width="118" height="54" rx="6" fill="#eaeef2"/>
+<text x="501.0" y="261" font-size="13.5" fill="#57606a" font-weight="700" text-anchor="middle">Blocked</text>
+<text x="501.0" y="279" font-size="11.5" fill="#57606a" text-anchor="middle">isolated</text>
+<rect x="568" y="236" width="118" height="54" rx="6" fill="#eaeef2"/>
+<text x="627.0" y="269" font-size="13.5" fill="#57606a" font-weight="700" text-anchor="middle">Blocked</text>
+<rect x="694" y="236" width="118" height="54" rx="6" fill="#eaeef2"/>
+<text x="753.0" y="269" font-size="13.5" fill="#57606a" font-weight="700" text-anchor="middle">Blocked</text>
+<rect x="820" y="236" width="118" height="54" rx="6" fill="#1a7f37"/>
+<text x="879.0" y="269" font-size="13.5" fill="#ffffff" font-weight="700" text-anchor="middle">Allow</text>
+<rect x="946" y="236" width="118" height="54" rx="6" fill="#9a6700"/>
+<text x="1005.0" y="261" font-size="13.5" fill="#ffffff" font-weight="700" text-anchor="middle">Limited</text>
+<text x="1005.0" y="279" font-size="11.5" fill="#ffffff" text-anchor="middle">DHCP, DNS, NTP</text>
+<rect x="20" y="298" width="158" height="54" rx="6" fill="#8250df"/>
+<text x="99" y="331" font-size="14.5" fill="#ffffff" font-weight="700" text-anchor="middle">Cameras</text>
+<rect x="190" y="298" width="118" height="54" rx="6" fill="#eaeef2"/>
+<text x="249.0" y="331" font-size="13.5" fill="#57606a" font-weight="700" text-anchor="middle">Blocked</text>
+<rect x="316" y="298" width="118" height="54" rx="6" fill="#eaeef2"/>
+<text x="375.0" y="331" font-size="13.5" fill="#57606a" font-weight="700" text-anchor="middle">Blocked</text>
+<rect x="442" y="298" width="118" height="54" rx="6" fill="#eaeef2"/>
+<text x="501.0" y="331" font-size="13.5" fill="#57606a" font-weight="700" text-anchor="middle">Blocked</text>
+<rect x="568" y="298" width="118" height="54" rx="6" fill="#eaeef2"/>
+<text x="627.0" y="323" font-size="13.5" fill="#57606a" font-weight="700" text-anchor="middle">Blocked</text>
+<text x="627.0" y="341" font-size="11.5" fill="#57606a" text-anchor="middle">isolated</text>
+<rect x="694" y="298" width="118" height="54" rx="6" fill="#eaeef2"/>
+<text x="753.0" y="331" font-size="13.5" fill="#57606a" font-weight="700" text-anchor="middle">Blocked</text>
+<rect x="820" y="298" width="118" height="54" rx="6" fill="#eaeef2"/>
+<text x="879.0" y="323" font-size="13.5" fill="#57606a" font-weight="700" text-anchor="middle">Blocked</text>
+<text x="879.0" y="341" font-size="11.5" fill="#57606a" text-anchor="middle">no internet</text>
+<rect x="946" y="298" width="118" height="54" rx="6" fill="#9a6700"/>
+<text x="1005.0" y="323" font-size="13.5" fill="#ffffff" font-weight="700" text-anchor="middle">Limited</text>
+<text x="1005.0" y="341" font-size="11.5" fill="#ffffff" text-anchor="middle">console only</text>
+<rect x="20" y="360" width="158" height="54" rx="6" fill="#57606a"/>
+<text x="99" y="393" font-size="14.5" fill="#ffffff" font-weight="700" text-anchor="middle">Guest</text>
+<rect x="190" y="360" width="118" height="54" rx="6" fill="#eaeef2"/>
+<text x="249.0" y="393" font-size="13.5" fill="#57606a" font-weight="700" text-anchor="middle">Blocked</text>
+<rect x="316" y="360" width="118" height="54" rx="6" fill="#eaeef2"/>
+<text x="375.0" y="393" font-size="13.5" fill="#57606a" font-weight="700" text-anchor="middle">Blocked</text>
+<rect x="442" y="360" width="118" height="54" rx="6" fill="#eaeef2"/>
+<text x="501.0" y="393" font-size="13.5" fill="#57606a" font-weight="700" text-anchor="middle">Blocked</text>
+<rect x="568" y="360" width="118" height="54" rx="6" fill="#eaeef2"/>
+<text x="627.0" y="393" font-size="13.5" fill="#57606a" font-weight="700" text-anchor="middle">Blocked</text>
+<rect x="694" y="360" width="118" height="54" rx="6" fill="#eaeef2"/>
+<text x="753.0" y="385" font-size="13.5" fill="#57606a" font-weight="700" text-anchor="middle">Blocked</text>
+<text x="753.0" y="403" font-size="11.5" fill="#57606a" text-anchor="middle">isolated</text>
+<rect x="820" y="360" width="118" height="54" rx="6" fill="#1a7f37"/>
+<text x="879.0" y="393" font-size="13.5" fill="#ffffff" font-weight="700" text-anchor="middle">Allow</text>
+<rect x="946" y="360" width="118" height="54" rx="6" fill="#9a6700"/>
+<text x="1005.0" y="385" font-size="13.5" fill="#ffffff" font-weight="700" text-anchor="middle">Limited</text>
+<text x="1005.0" y="403" font-size="11.5" fill="#ffffff" text-anchor="middle">DHCP, DNS</text>
+<rect x="20" y="431" width="22" height="16" rx="4" fill="#1a7f37"/>
+<text x="50" y="444" font-size="12.5" fill="#1f2328">may start a connection</text>
+<rect x="250" y="431" width="22" height="16" rx="4" fill="#9a6700"/>
+<text x="280" y="444" font-size="12.5" fill="#1f2328">only the named ports or devices</text>
+<rect x="540" y="431" width="22" height="16" rx="4" fill="#eaeef2"/>
+<text x="570" y="444" font-size="12.5" fill="#1f2328">can't start one; replies to the other side's connections still get back</text>
+<text x="20" y="482" font-size="12.5" fill="#57606a">A starting point, not a prescription. Fill in your own before building a single rule.</text>
+</svg>
