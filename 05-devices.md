@@ -80,7 +80,7 @@ Brand-neutral where possible; Synology specifics noted, since that's what this p
 
 - Everything that isn't a computer, phone, tablet, media player or server goes on IoT.
 - Before moving each device, note how it's controlled (app over the cloud, or local), so you know whether it needs to reach anything at home.
-- Devices that need the local network (printers, casting targets) work across networks with mDNS relay and a Home → IoT allow, but not on a network with device isolation: there they have to be added by IP, or moved to a Home devices network without it (`03-techniques.md`).
+- Devices that need the local network (printers, casting targets) work across networks with mDNS relay and a Home → IoT allow, but not on a network whose device isolation drops their discovery answers. Isolate with rules that let mDNS through (`04-unifi.md`); failing that, add them by IP or move them to a Home devices network without isolation (`03-techniques.md`).
 - Replace devices that stop getting updates; there's no hardening a device that doesn't patch.
 - Unidentified devices are findings: identify them from the MAC vendor, DHCP hostname and the traffic they make, or block them.
 
