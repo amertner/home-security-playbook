@@ -66,7 +66,7 @@ Write each result in a table: alarm, how it was fired, arrived or not, how long 
 | Create the networks, Wi-Fi names and zones; leave the servers where they are | Snapshot diff shows only what you meant | `04` |
 | Pilot: one of your own devices on Home for a few days | Files, backup, casting, printing and streaming all work; throughput to the NAS is acceptable | `04` |
 | Move the family's devices to Home, then IoT devices, then cameras, one camera first | Each person's usual things work the same evening | `04`, `05` |
-| Limit IoT, the servers and cameras to the gateway services they need; device isolation on IoT and Guest | From IoT: no gateway login, no other IoT device, no Home or Servers | `04` |
+| Limit IoT, the servers and cameras to the gateway services they need; device isolation on IoT and Guest | From IoT: no gateway login, no other IoT device, no Home or Servers. From Home: the printers and casting targets still appear | `04` |
 | Switch ports: one network each, tagged VLANs blocked, unused ports off | A laptop on a spare port gets the restricted network or nothing | `04` |
 
 ## 6. Harden inside (ongoing, one item at a time)
