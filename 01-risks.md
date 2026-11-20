@@ -30,7 +30,7 @@ Write this list early; it's the real perimeter. For a setup like this it's usual
 - The **domain registrar and DNS host**, if you own a domain (whoever controls DNS can get certificates and mail for it).
 - The **Tailscale login**, and the identity it signs in with (often GitHub, Google or Microsoft): whoever holds it can add a device to your network.
 
-Each should have a phishing-resistant second factor (passkey or hardware key) where offered, an up-to-date recovery route, and sign-in alerts on. These matter as much as anything on the network.
+Each should have a phishing-resistant second factor (passkey or hardware key) where offered, an up-to-date recovery route, and sign-in alerts on. These matter as much as anything on the network. The first two, and the family's part in them, have their own chapter: `06-accounts.md`.
 
 ## Trusted with limits
 

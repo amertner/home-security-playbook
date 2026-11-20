@@ -10,9 +10,9 @@ Each row is something **you** apply. Claude prepares it, reads the result back a
 
 | Do | Check | More |
 | --- | --- | --- |
-| A password manager, if there isn't one, with 2FA and a printed emergency kit | You can sign in on a second device | `03`, Accounts |
-| A **private git repo**, 2FA on the git host. Copy this playbook in, and `starter-kit/CLAUDE.template.md` to the root as `CLAUDE.md` | Claude answers the first prompt in `starter-kit/prompts.md` from it | `06` |
-| Fill in what you already know in `CLAUDE.md`; start `TODO.md` | Committed | `06` |
+| A password manager, if there isn't one, with 2FA and a printed emergency kit | You can sign in on a second device | `06` |
+| A **private git repo**, 2FA on the git host. Copy this playbook in, and `starter-kit/CLAUDE.template.md` to the root as `CLAUDE.md` | Claude answers the first prompt in `starter-kit/prompts.md` from it | `07` |
+| Fill in what you already know in `CLAUDE.md`; start `TODO.md` | Committed | `07` |
 
 Everything after this is recorded in the repo as it's done. Starting the repo later means reconstructing what you changed and why.
 
@@ -20,17 +20,19 @@ Everything after this is recorded in the repo as it's done. Starting the repo la
 
 | Do | Check | More |
 | --- | --- | --- |
-| List the accounts that are effectively root; passkey or 2FA, recovery route and sign-in alerts on each | The table in `CLAUDE.md` is complete; recovery codes are in the password manager | `01` |
+| List the accounts that are effectively root; passkey or 2FA, recovery route and sign-in alerts on each | The table in `CLAUDE.md` is complete; recovery codes are in the password manager | `01`, `06` |
+| The mail service, for everyone: second factor required, POP off, IMAP and app passwords only where there's a named reason, sign-in countries limited, forwarding out of the domain reviewed | A mail client with only a mailbox password is refused, over IMAP and POP | `06` |
+| Each family member: password manager with their own printed kit, a generated mailbox password, a second factor, recovery routes, filters read | Each signs in to the password manager on a second device without help | `06` |
 | Immutable daily snapshots on every NAS share that matters | Restore a file from yesterday's snapshot; try to delete a locked snapshot and fail | `03`, Recovery |
 | Off-site backup, encrypted on the client, key in the password manager | Restore a folder from it to a different machine. The first upload can take days | `03`, `05` |
-| A backup for each computer | Restore one file from each | `09` |
+| A backup for each computer | Restore one file from each | `10` |
 | Gateway backup file and NAS config export, stored off the device | The files exist somewhere else, dated | `04` |
 
 ## 2. Know what you have (a weekend)
 
 | Do | Check | More |
 | --- | --- | --- |
-| A view-only gateway user; a read-only snapshot script | Snapshot JSON committed, no secrets in it; a second run shows an empty diff | `06`, Snapshots |
+| A view-only gateway user; a read-only snapshot script | Snapshot JSON committed, no secrets in it; a second run shows an empty diff | `07`, Snapshots |
 | Client inventory: every device, owner, purpose, target network | No unidentified devices left, or each one is a written finding | `03` |
 | NAS audit and workstation baselines (read-only scripts) | Output committed | `05` |
 | `risk-assessment.md`: findings and a numbered action list | You agree with the order | `starter-kit/prompts.md` |
@@ -54,7 +56,7 @@ Everything after this is recorded in the repo as it's done. Starting the repo la
 | NAS login alerts and tighter auto-block | Fail a login on purpose; the push arrives | `05` |
 | Heartbeats on backups, snapshots and scheduled checks | Stop one job; the alert arrives when the ping is missed | `03` |
 | Canaries: a decoy credential, a decoy document | Use each once; the alert arrives | `03` |
-| Gateway logs copied to the NAS, with a retention limit | Yesterday's entries are there | `04`, `07` |
+| Gateway logs copied to the NAS, with a retention limit | Yesterday's entries are there | `04`, `08` |
 
 Write each result in a table: alarm, how it was fired, arrived or not, how long it took.
 
@@ -77,6 +79,7 @@ Write each result in a table: alarm, how it was fired, arrived or not, how long 
 | NAS: root scheduled tasks run only root-owned files | Audit output shows none owned by a user | `05` |
 | Containers: pinned versions, non-root, bound to localhost, pinned subnets, no secrets in the environment | `inspect` shows it; the service still works after a restart | `03` |
 | Computers: standard users, disk encryption, automatic updates, firewall | Baseline re-run shows it | `05` |
+| Every phone and computer signed in to mail or the password manager: screen lock, updates, find-and-erase, theft protection | Seen on each device; no device left that can't be updated | `06` |
 | Kids' accounts and devices | A child account can't install or buy without approval | `05` |
 
 ## 7. Prove it (a day)
@@ -85,13 +88,13 @@ Write each result in a table: alarm, how it was fired, arrived or not, how long 
 | --- | --- | --- |
 | Assume-compromise test from Home, IoT, Cameras, Guest and a NAS container | Results match the matrix; every surprise is a finding | `starter-kit/prompts.md` |
 | Scan from outside: phone hotspot and a short-lived cloud VM | Nothing answers that shouldn't | `03` |
-| Write down what you accept | Listed as deliberate exceptions in `CLAUDE.md` | `06` |
+| Write down what you accept | Listed as deliberate exceptions in `CLAUDE.md` | `07` |
 
 ## 8. Operate (ten minutes a week)
 
 | Do | Check | More |
 | --- | --- | --- |
-| Put the routine in a calendar | The first monthly review happened | `07` |
-| Write the release-impact skill | Tested on the last update | `06` |
-| Read `08-when-things-go-wrong.md` once, calmly | You can block a device on the gateway from your phone; everything a rebuild needs is reachable without the NAS | `08` |
-| Name a backup person; write the family's page | They've signed in to the password manager once | `07` |
+| Put the routine in a calendar | The first monthly review happened | `08` |
+| Write the release-impact skill | Tested on the last update | `07` |
+| Read `09-when-things-go-wrong.md` once, calmly | You can block a device on the gateway from your phone; everything a rebuild needs is reachable without the NAS | `09` |
+| Name a backup person; write the family's page | They've signed in to the password manager once; the page has the six habits from `06` | `06`, `08` |

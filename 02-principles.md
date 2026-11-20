@@ -59,7 +59,7 @@ Every step has a price, mostly paid by the family rather than by you. Knowing it
 | Standard user accounts | Malware runs without admin rights | An admin password prompt for every install; children ask you more often |
 | Nothing exposed | No service of yours can be attacked from the internet | Everyone who needs remote access needs Tailscale on their device, including relatives |
 | Everything in git, changes applied by hand | Reviewable, rebuildable, no agent mistakes going live | Every change takes a few minutes longer, and the docs go stale if you skip them once |
-| The whole setup | One problem stays one problem | One person understands it. Plan for when that person isn't there (`07-operating.md`) |
+| The whole setup | One problem stays one problem | One person understands it. Plan for when that person isn't there (`08-operating.md`) |
 
 ## Where to stop
 

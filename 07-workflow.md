@@ -1,6 +1,6 @@
-# 6. Working method: running it as a project with Claude
+# 7. Working method: running it as a project with Claude
 
-![A loop of five steps: Claude reads and prepares, you apply, both verify, Claude records. Claude's access is read-only by construction.](images/06-workflow.svg)
+![A loop of five steps: Claude reads and prepares, you apply, both verify, Claude records. Claude's access is read-only by construction.](images/07-workflow.svg)
 
 The settings are the easy part. What made the difference was treating the home network like a small production system: everything in git, read-only tooling, Claude doing the research and drafting, and a human applying anything that changes state.
 
@@ -11,9 +11,10 @@ Create it before changing anything (step 0 in `checklist.md`). The first weeks p
 Suggested layout:
 
 ```
-CLAUDE.md              context and working rules for Claude; start here
+CLAUDE.md              working rules for Claude and a map of the docs; start here
 README.md              what's where
-TODO.md                follow-ups with dates, decisions still open
+TODO.md                open follow-ups with dates, decisions still open
+log/                   one file per month: what went wrong, the cause, the fix
 risk-assessment.md     threats, ratings, actions and their status
 docs/playbook/         this playbook
 unifi/
@@ -35,18 +36,46 @@ home/                  plain-language docs for the family: how to get on Wi-Fi, 
 - **Private**, with 2FA on the git host. Remember who else can read it: the git host, the AI provider whose agent works in it, and every machine with a clone. The repo becomes a complete map of the network, so treat it like a secret, even though it holds none.
 - **No secrets in it, ever.** `.env` files are gitignored; each project commits a `.env.example`. Snapshot scripts must strip secrets before writing.
 - **GitHub issues** for actions, linked from `risk-assessment.md`, so open work is visible and dated.
-- **Commit after each change** with a message saying what and why. The history becomes the change log.
+- **Commit after each change** with a message saying what and why. The history becomes the change log, so the docs don't have to be one.
 
-## CLAUDE.md: context and rules
+## CLAUDE.md: rules and a map
 
-`starter-kit/CLAUDE.template.md` is a template. What makes it work:
+`starter-kit/CLAUDE.template.md` is a template. Claude reads this file at the start of every session, before it knows what the task is, so every line costs attention each time. Keep it to what applies everywhere:
 
 - **Working rules** at the top: where things run, least privilege, nothing exposed, who applies destructive changes.
-- **Inventory** with facts Claude can't easily rediscover: addresses, which account runs what, quirks.
+- **A map:** each system with its address, how Claude reaches it, and the doc to read before touching it.
 - **Deliberate exceptions:** things you've decided to accept, marked "don't flag again". Without this list every audit re-raises them.
-- **Lessons:** each time Claude gets something wrong and has to backtrack, ask it to propose a line for `CLAUDE.md`. Over weeks this becomes the most valuable section: "on <date> I assumed X; check Y first".
-- **Dates** on every fact that can go stale.
-- Keep it current: when a service moves or a setting changes, the same commit updates `CLAUDE.md`.
+- **Lessons that apply everywhere,** one line each. A lesson about one system goes in that system's doc.
+
+Start with everything in this one file; that's fine for the first weeks. When it passes a couple of screens, split it as described next.
+
+## Keeping the docs lean
+
+The repo grows fast, and most of what it grows is history: "done on", "until then", "replaced by". After six weeks ours had a `CLAUDE.md` three times the size it needed to be, a to-do list that was mostly done items, and finished plans sitting beside the docs that described their result. Claude read all of it, every time, and so did we.
+
+Give each kind of fact one home:
+
+| Where | Holds | Read |
+| --- | --- | --- |
+| `CLAUDE.md` | Rules that apply everywhere, the map, deliberate exceptions | Every session |
+| Area docs (`nas/README.md`, `unifi/how-it-works.md`, a notes file per operating system) | How that system is now and why, its own rules and decided questions | When working on that system |
+| `log/` | Investigations: the symptom in the words you'd search for, the cause, the fix, the wrong turn | When the symptom comes back (`grep`) |
+| `TODO.md` or issues | Open work only | When planning |
+| Snapshots | Exact current values | Instead of asking |
+| Git history | What changed and when | Rarely |
+
+The rules that keep it that way:
+
+- **A line earns its place in `CLAUDE.md`** only if it applies across systems, or a session would go wrong without it before it knew which doc to read. Its first rule is "read the system's doc before touching or advising on it".
+- **Area docs are written in the present tense.** Describe how things are and why. Leave out when it changed and what it replaced: `git log` has that. Keep a date only on a fact that can go stale or a check that is due.
+- **The lesson and its story live apart.** When Claude backtracks, the story goes in the log, and one or two lines of rule go in the system's doc. The log entry's heading quotes the error text, because that is what you'll search for next time.
+- **Decided questions sit next to the system** as a short "don't suggest changing" list with the reason. They are the lines that save the most time per word.
+- **Done items are deleted,** not ticked. The commit message is the record.
+- **A plan is deleted when its work is finished.** First move what is still true into the area doc. A finished plan left in place gets read as current, and its "to do" lines get raised again.
+- **One home per fact;** everywhere else points to it. Two copies drift, and Claude can't tell which is right.
+- **Review on a schedule** (`08-operating.md`): ask Claude to list what in `CLAUDE.md` could move out, what in the area docs is history, and which done items remain. `starter-kit/prompts.md` has the prompt.
+
+The trade-off is real: a rule moved out of `CLAUDE.md` is only seen if Claude opens the area doc. That is why the "read first" rule and the map come first, and why the exceptions that audits keep re-raising stay in.
 
 ## Snapshots: read-only exports of live config
 

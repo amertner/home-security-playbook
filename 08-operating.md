@@ -1,8 +1,8 @@
-# 7. Operating: staying in a good state
+# 8. Operating: staying in a good state
 
-![Six recurring jobs from each alert to yearly, and a device's life in three stages: add, run, remove.](images/07-operating.svg)
+![Six recurring jobs from each alert to yearly, and a device's life in three stages: add, run, remove.](images/08-operating.svg)
 
-Building this takes weeks; keeping it true takes about ten minutes a week and an hour a month, if the routine is written down. This chapter is the planned work; the unplanned is in `08-when-things-go-wrong.md`. Without one, the setup decays quietly: an update resets a setting, an alert route breaks, a forgotten device stays trusted, a backup stops.
+Building this takes weeks; keeping it true takes about ten minutes a week and an hour a month, if the routine is written down. This chapter is the planned work; the unplanned is in `09-when-things-go-wrong.md`. Without one, the setup decays quietly: an update resets a setting, an alert route breaks, a forgotten device stays trusted, a backup stops.
 
 Two things carry most of it: **the snapshot diff** (what changed, including what you didn't change) and **heartbeats** (what stopped). Put the recurring items below in a calendar, or as dated lines in `TODO.md`.
 
@@ -10,14 +10,14 @@ Two things carry most of it: **the snapshot diff** (what changed, including what
 
 | When | Do | Check |
 | --- | --- | --- |
-| **When an alert arrives** | Look at it the same day (`08-when-things-go-wrong.md`) | Every alert ends as "explained", "fixed" or "tuned out", never "ignored" |
+| **When an alert arrives** | Look at it the same day (`09-when-things-go-wrong.md`) | Every alert ends as "explained", "fixed" or "tuned out", never "ignored" |
 | **After any gateway or NAS update** | Run the release-impact routine (`04-unifi.md`, "After every update"): snapshots, diff, release notes | UPnP still off, forwards unchanged, IPS and honeypots on, alarms still deliver, NAS SSH still key-only |
 | **Weekly** (10 min) | Container update check: new releases for pinned images, notes read, security fixes applied | Heartbeat dashboard all green; last night's backup and snapshot succeeded |
 | **Monthly** (1 hour) | The monthly review prompt (`starter-kit/prompts.md`): IPS detections, honeypot hits, blocked flows by rule, failed logins, compared with last month. Run every snapshot and commit. Go through the client list for anything new or unnamed | Nothing unknown on any network; NAS volume, snapshot and backup space have headroom; `TODO.md` has nothing overdue |
 | **Quarterly** | Fire every alarm on purpose. Restore one file from a snapshot and one from off-site. Re-run the workstation baselines. Review who is admin where, and the devices trusted by each "effectively root" account. Prune (below) | Each alarm arrived, with the time noted. Both restores opened. No admin or trusted device you can't name |
 | **Yearly** | Walk through each `REBUILD.md`. Have your backup person get into the password manager. Scan from outside. Assume-compromise test from each network. Review deliberate exceptions and source allowlists: still needed, addresses still right? List devices that no longer get updates. Check the UPS battery with a real cut | Domains and certificates renew automatically and the card on file is valid; recovery codes and contacts are current |
 
-If that's too much, keep the first three rows and the quarterly alarm and restore tests. Those catch the failures in `10-lessons-learned.md`.
+If that's too much, keep the first three rows and the quarterly alarm and restore tests. Those catch the failures in `11-lessons-learned.md`.
 
 ## Adding a device
 
@@ -61,12 +61,12 @@ Most of this prunes itself if set up with a limit. The quarterly job is to check
 | **Camera recordings** | Yes, the console overwrites the oldest | Set retention by choice, not by disk size: how far back do you want footage of your own house to exist? |
 | **Gateway config backups** | Yes, the gateway keeps a fixed number | Check the copy off the gateway is recent |
 | **Scheduled-task and script logs** | No | Rotate or delete by age in the script itself |
-| **The repo** | No | Nothing needed; snapshot JSON is small. Prune stale lines from `CLAUDE.md` and `TODO.md` monthly, since a wrong fact there misleads Claude |
+| **The repo's docs** | No | Monthly, have Claude review them (`07-workflow.md`, "Keeping the docs lean"): move system detail out of `CLAUDE.md`, delete done items and finished plans, rewrite history as current state. A stale fact misleads Claude, and a long file gets skimmed. Snapshot JSON is small and needs nothing |
 | **Access** | No | Quarterly: tailnet devices, trusted devices and app passwords on each key account, API tokens, SSH keys, guest and source-address allowlists, Wi-Fi passwords handed out, unused accounts in the password manager |
 
 ## When something goes wrong
 
-Alerts you can't explain, damaged files, a taken-over account and rebuilding a machine are in `08-when-things-go-wrong.md`. Read it once before you need it.
+Alerts you can't explain, damaged files, a taken-over account and rebuilding a machine are in `09-when-things-go-wrong.md`. Read it once before you need it.
 
 ## If you're not there
 

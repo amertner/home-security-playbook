@@ -2,7 +2,9 @@
 
 <!-- Template from the security playbook. Copy to the root of your own repo as CLAUDE.md and fill in the TODOs as discovery goes. Delete this comment. -->
 
-Context for Claude when helping me run my home network, NAS, cameras and devices. The playbook in `docs/playbook/` explains the approach; this file holds the facts and rules for *this* setup. Facts carry a date; update them in the same commit as the change.
+Context for Claude when helping me run my home network, NAS, cameras and devices. The playbook in `docs/playbook/` explains the approach; this file holds the facts and rules for *this* setup. Facts that can go stale carry a date; update them in the same commit as the change.
+
+This file is read at the start of every session. Once a system's section passes a screen, move it to that system's doc (`nas/README.md`, `unifi/how-it-works.md`) and leave a line here saying what to read first (playbook `07-workflow.md`, "Keeping the docs lean").
 
 ## How to work with me here
 
@@ -16,7 +18,8 @@ Context for Claude when helping me run my home network, NAS, cameras and devices
 - **Verify claims** about security features against the vendor's or project's own docs, not search snippets.
 - **Before blaming a firewall rule,** check the flow logs for blocked attempts from that device at that time.
 - **Push back** if a request doesn't make sense or there's a better way. Don't guess at a resource you can't reach; ask for access.
-- **When you make a mistake** and have to backtrack, propose a line for the Lessons section below.
+- **Before diagnosing a fault,** search `log/` for the symptom. **When you make a mistake** and have to backtrack, write the story in `log/` and propose a one-line rule: in the system's doc, or in Lessons below if it applies everywhere.
+- **Keep the docs lean.** Area docs say how things are now and why, not what changed when. Delete done items from `TODO.md` and delete a plan once its work is finished, after moving what is still true into the area doc. One home per fact.
 - **Anything installed** on a machine (scheduled task, service, script, agent) gets its source in this repo and a line in that machine's README.
 - **Commits:** one change per commit, saying what and why. Check the branch right before committing.
 
@@ -116,6 +119,6 @@ Parties relied on that aren't root, and the limit that keeps them so (playbook `
 
 ## Lessons
 
-One line each, with a date: what was assumed, what was true, what to check first next time.
+One line each, for rules that apply everywhere: what to check first next time. The story goes in `log/`; a rule about one system goes in that system's doc.
 
 - TODO

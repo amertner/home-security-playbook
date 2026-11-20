@@ -317,7 +317,7 @@ def fig_devices():
         b, "Read each setting's current state before changing it, and record it in the repo.")
 
 
-# ----------------------------------------------------------- 06 workflow
+# ----------------------------------------------------------- 07 workflow
 def fig_workflow():
     steps = [("Claude", "blue", "1 Read", "Snapshots and live state, through read-only accounts"),
              ("Claude", "blue", "2 Prepare", "Exact steps, what could break, how to check, how to roll back"),
@@ -337,7 +337,7 @@ def fig_workflow():
     b += rect(20, 280, 1060, 46, DARK, rx=8)
     b += text(550, 308, "Read-only by construction: a view-only gateway user · a standard SSH user with no admin rights · "
               "an MCP server that allows only named operations", 12.5, "#ffffff", None, "middle")
-    doc("06-workflow.svg", 370,
+    doc("07-workflow.svg", 370,
         "One change, five steps: Claude prepares, you apply",
         "A loop of five steps. Claude reads the current state through read-only accounts and prepares the exact "
         "steps. You apply them. Both verify by re-running the snapshot and testing. Claude records the change in "
@@ -345,7 +345,7 @@ def fig_workflow():
         b, "The repo is the memory: what was changed, why, and what the config looked like before and after.")
 
 
-# ---------------------------------------------------------- 07 operating
+# ---------------------------------------------------------- 08 operating
 def fig_operating():
     b = text(20, 72, "THE RHYTHM", 11, MUTE, 700)
     beats = [("Each alert", "Explained, fixed or tuned the same day", "red"),
@@ -375,7 +375,7 @@ def fig_operating():
         b += header_card(x, 220, 340, 190, t, items, c)
         if i < 2:
             b += arrow(x + 342, 315, x + 357, 315, "grey", 3)
-    doc("07-operating.svg", 462,
+    doc("08-operating.svg", 462,
         "Operating: a rhythm, and a way in and out for every device",
         "Top: six recurring jobs, from handling each alert the same day to a yearly rebuild walk-through. "
         "Bottom: a device's life in three stages. Add: right network, default password changed, recorded. Run: "
@@ -383,7 +383,7 @@ def fig_operating():
         b, "Removal is the step most often skipped: a device you no longer own that is still signed in is an open door.")
 
 
-# -------------------------------------------------------------- 08 tools
+# -------------------------------------------------------------- 10 tools
 def fig_tools():
     cols = [("Get in safely", "blue", ["Tailscale", "A password manager", "Passkeys and hardware keys"]),
             ("Find out", "amber", ["Gateway IPS and honeypots", "A push service: Pushover, ntfy",
@@ -397,7 +397,7 @@ def fig_tools():
     b = ""
     for i, (t, c, items) in enumerate(cols):
         b += header_card(20 + i * 214, 60, 204, 196, t, items, c)
-    doc("09-tools.svg", 298,
+    doc("10-tools.svg", 298,
         "The tools, by the job each one does",
         "Five groups. Get in safely: Tailscale, a password manager, passkeys. Find out: IPS and honeypots, a push "
         "service, heartbeats, canary tokens. Get it back: snapshots, off-site backup, per-computer backups, a UPS. "
@@ -405,7 +405,7 @@ def fig_tools():
         b, "Free tiers cover most of this at household scale.")
 
 
-# ------------------------------------------------------- 08 exceptions
+# ------------------------------------------------------- 09 exceptions
 def fig_exceptions():
     steps = [("Alert", "grey", "Something odd", "Note the time. Which device, which network, what did it try?"),
              ("5 minutes", "amber", "Explain it", "The client list and the flow log usually answer it"),
@@ -422,7 +422,7 @@ def fig_exceptions():
     b += arrow(280, 220, 280, 250, "green", 2.5)
     b += rect(20, 252, 520, 40, COL["green"][1], COL["green"][0], rx=20)
     b += text(280, 277, "Explained: note it, and tune the alarm so it doesn't repeat", 13, INK, 600, "middle")
-    doc("08-when-things-go-wrong.svg", 336,
+    doc("09-when-things-go-wrong.svg", 336,
         "When something goes wrong: contain first, understand second",
         "A flow of six steps. An alert arrives; spend five minutes explaining it. If it is explained, note it "
         "and tune the alarm. If not: contain the device, investigate what it reached, recover by wiping, "

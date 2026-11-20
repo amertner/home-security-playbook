@@ -60,19 +60,21 @@ Roughly in order, following `checklist.md`. Each assumes Claude Code in your rep
 
 > Container updates: for each pinned image, find the latest release, read the release notes between ours and it, flag security fixes and breaking changes, and prepare the compose changes. Don't compare tags by sorting; read the release list.
 
-> I'm adding a device: <what it is>. Following `docs/playbook/07-operating.md`, tell me which network it belongs on and why, what to change on it before it joins, and what to record. After I've set it up, read the blocked flows for its address and tell me whether it needs any allow rule. Update the inventory and `CLAUDE.md`.
+> I'm adding a device: <what it is>. Following `docs/playbook/08-operating.md`, tell me which network it belongs on and why, what to change on it before it joins, and what to record. After I've set it up, read the blocked flows for its address and tell me whether it needs any allow rule. Update the inventory and `CLAUDE.md`.
 
 > I'm retiring <device or service>. Search the repo and the snapshots for everything that refers to it or trusts it (reservations, firewall rules and groups, switch ports, tailnet, SSH keys, accounts, shares, backups, heartbeats, tokens, DNS names) and give me the removal checklist in a safe order. After I've done it, re-run the snapshots and confirm nothing still refers to it.
 
 > Quarterly: list every alarm we have and the command that fires each; I'll run them and tell you what arrived. Then check free space and retention for snapshots, off-site backup, syslog and container logs, and list tailnet devices, tokens and allowlist addresses I should confirm are still needed.
 
-> We just had to backtrack on something. Propose a one-line lesson for `CLAUDE.md` that would have stopped it, with the date.
+> We just had to backtrack on something. Write the story as an entry in this month's file in `log/` (symptom in the words I'd search for, cause, fix, the wrong turn), and propose a one-line rule that would have stopped it, for the system's doc, or for `CLAUDE.md` only if it applies everywhere.
+
+> Review `CLAUDE.md` and the docs it points to against `docs/playbook/07-workflow.md`, "Keeping the docs lean". List, without changing anything yet: lines in `CLAUDE.md` that belong in a system's doc; facts held only in `CLAUDE.md` that would be lost if they were cut; history written into area docs; done items in `TODO.md`; finished plans; and facts that appear in two places. Then propose the edits, with the size of `CLAUDE.md` before and after.
 
 > Walk through `nas/REBUILD.md` with me on paper, assuming the password manager is unavailable. List every step that would fail and what's needed to fix it.
 
 ## 6. When something goes wrong
 
-> This alert just arrived: <paste it>. Using only the read-only accounts, tell me which device it was, what else that device did in the hour around it (flows, NAS logs), and whether `docs/playbook/08-when-things-go-wrong.md` says to treat it as real. Change nothing. If I should contain it, tell me exactly what to click.
+> This alert just arrived: <paste it>. Using only the read-only accounts, tell me which device it was, what else that device did in the hour around it (flows, NAS logs), and whether `docs/playbook/09-when-things-go-wrong.md` says to treat it as real. Change nothing. If I should contain it, tell me exactly what to click.
 
 > I've contained <device or account>. Build a timeline from the gateway flows, the syslog copy and the NAS logs: first sign, what it reached, which accounts were used, what changed. Run the snapshots and diff them against the last commit before the first sign. List what I need to change, restore or rotate, in order.
 

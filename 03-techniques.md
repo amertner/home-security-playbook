@@ -108,6 +108,8 @@ Grouped by layer, roughly in the order you'd build them. UniFi specifics are in 
 
 ## Accounts and secrets
 
+The mailbox and password manager settings, person by person, are in `06-accounts.md`.
+
 - **A password manager** for everything, with a unique password per account and passkeys where offered.
 - **A recovery plan:** who can get into the password manager if you can't, and how. Written down, tested.
 - **Secrets never in git, images, configs or command lines.** `.env` files gitignored, with a `.env.example` committed beside them.

@@ -1,6 +1,6 @@
-# 8. When things go wrong
+# 9. When things go wrong
 
-![An alert leads to five minutes of explaining it. If it can't be explained: contain, investigate, recover, learn. If it can: note it and tune the alarm.](images/08-when-things-go-wrong.svg)
+![An alert leads to five minutes of explaining it. If it can't be explained: contain, investigate, recover, learn. If it can: note it and tune the alarm.](images/09-when-things-go-wrong.svg)
 
 The page to open when an alert fires, something looks wrong, or a machine has to be rebuilt. Read it once now, while nothing is happening, and decide the containment steps in advance: you should know how to block a device from your phone before you need to.
 
@@ -69,7 +69,7 @@ A login you didn't make, an admin you didn't create, a setting no update explain
 
 Stop the session. Read its transcript for what it ran and what it read. Rotate anything it could have read, undo what it changed, and add the rule that would have prevented it to `CLAUDE.md`. If it had been reading untrusted content (mail, web pages), treat instructions it followed from there as an attack.
 
-A **lost or stolen device** is the removal checklist in `07-operating.md`, done remotely and at once.
+A **lost or stolen device** is the removal checklist in `08-operating.md`, done remotely and at once.
 
 ## Afterwards
 

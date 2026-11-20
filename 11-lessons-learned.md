@@ -1,4 +1,4 @@
-# 10. Lessons learned
+# 11. Lessons learned
 
 Real incidents and surprises from building this, each with the rule it led to. Worth giving to Claude early: most of these are mistakes it made, or would have.
 
@@ -37,6 +37,7 @@ Real incidents and surprises from building this, each with the rule it led to. W
 - **A test that changed something.** A dialog test used a real installer as its sample command and reinstalled an app. *Rule: use `/usr/bin/true` (or an equally harmless command) in tests of prompts and permissions.*
 - **Wrong conclusions from Wi-Fi gaps.** Disconnects were put down to idle phones; the access point's own log showed it was kicking them off. *Rule: get the reason from the AP's log, and compare against a second client.*
 - **Something installed and forgotten.** A monitoring agent installed during one session was found running a month later with no record of it. *Rule: anything installed gets its source in the repo and a line in the machine's README.*
+- **The context file filled up with history.** Every fix added a dated paragraph to `CLAUDE.md`, done items stayed in the to-do list, and finished plans stayed beside the docs describing their result. *Rule: rules and a map in `CLAUDE.md`, current state in each system's doc, stories in a log, done items deleted (`07-workflow.md`).*
 - **Parallel sessions.** A commit landed on another session's branch, and another picked up a different session's uncommitted edit. *Rule: check the branch right before committing; worktrees for parallel work; stage only your own hunks.*
 
 ## Design decisions that held up

@@ -1,6 +1,6 @@
-# 9. Tools and services
+# 10. Tools and services
 
-![The tools in five groups by job: get in safely, find out, get it back, stay current, prove it.](images/09-tools.svg)
+![The tools in five groups by job: get in safely, find out, get it back, stay current, prove it.](images/10-tools.svg)
 
 What each is for here. Free tiers are enough for most of them at household scale. Check current pricing and features before signing up; this list is from November 2026.
 

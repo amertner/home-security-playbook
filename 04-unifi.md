@@ -114,4 +114,4 @@ Updates to UniFi OS, the Network application and device firmware have changed se
 2. Check UPnP, port forwards, region blocking, IPS state, honeypots, alarms, and the SIEM destination.
 3. Read the release notes for anything security-related or any renamed setting.
 
-A Claude skill that does these steps (see `06-workflow.md`) is well worth the hour it takes to write.
+A Claude skill that does these steps (see `07-workflow.md`) is well worth the hour it takes to write.
