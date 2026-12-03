@@ -1,6 +1,6 @@
 # Prompts to get started
 
-Roughly in order, following `checklist.md`. Each assumes Claude Code in your repo, with the playbook in `docs/playbook/` and a `CLAUDE.md` at the root; create that repo first (private, 2FA on the git host), before changing anything on the network. Adapt freely; the point of each is the shape: what to read, what not to change, what to produce.
+Roughly in order, following [`checklist.md`](../checklist.md). Each assumes Claude Code in your repo, with the playbook in `docs/playbook/` and a `CLAUDE.md` at the root; create that repo first (private, 2FA on the git host), before changing anything on the network. Adapt freely; the point of each is the shape: what to read, what not to change, what to produce.
 
 ## 0. Setup
 

@@ -1,6 +1,6 @@
 # CLAUDE.md: home network and security
 
-<!-- Template from the security playbook. Copy to the root of your own repo as CLAUDE.md and fill in the TODOs as discovery goes. Delete this comment. -->
+> **Template from the security playbook.** Copy this file to the root of your own repo as `CLAUDE.md` and fill in the TODOs as discovery goes. Delete this note once it's copied.
 
 Context for Claude when helping me run my home network, NAS, cameras and devices. The playbook in `docs/playbook/` explains the approach; this file holds the facts and rules for *this* setup. Facts that can go stale carry a date; update them in the same commit as the change.
 

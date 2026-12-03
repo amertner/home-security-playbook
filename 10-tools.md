@@ -69,7 +69,7 @@ What each is for here. Free tiers are enough for most of them at household scale
 
 | Feature | Use |
 | --- | --- |
-| **CLAUDE.md** | Persistent context and rules (`starter-kit/CLAUDE.template.md`) |
+| **CLAUDE.md** | Persistent context and rules ([`starter-kit/CLAUDE.template.md`](starter-kit/CLAUDE.template.md)) |
 | **MCP servers** | Structured, limited access to the NAS, mail or other systems; register per machine |
 | **Skills** | Recurring procedures (release impact, container updates, audits) |
 | **Hooks** | Enforce rules in code: block web fetches after untrusted content, block a `cd` prefix that bypasses allow-rules, and so on |

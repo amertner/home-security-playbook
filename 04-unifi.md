@@ -19,7 +19,7 @@ For a UniFi gateway (Dream Machine, Cloud Gateway or similar) on a recent Networ
 
 ## Networks
 
-- Create Home, IoT, Cameras and Guest as VLANs (see the table in `03-techniques.md`). Leave the existing default network as Servers, holding the NAS and UniFi devices.
+- Create Home, IoT, Cameras and Guest as VLANs (see the table in [`03-techniques.md`](03-techniques.md)). Leave the existing default network as Servers, holding the NAS and UniFi devices.
 - Give each network its own subnet, sized with room to grow, and the gateway as its only DNS server.
 - Longer DHCP leases (a week) so devices keep addresses through absences; reservations for anything a rule refers to.
 - **Device isolation:** for IoT, Cameras and Guest. On UniFi there are two settings, and on IoT you need both: **Client Device Isolation** on the SSID only stops clients on the *same access point* from talking; **Device Isolation (ACL)**, a network-level setting on the Networks page, covers clients on different APs and wired ones. Test with two devices on different APs. Expect to switch both off briefly when a new device's app has to find it from a phone on the same network, and expect devices that talk to each other directly (speaker groups, some hubs) to need a different answer. Device Isolation (ACL) also stops Home finding anything on that network: the gateway's mDNS relay repeats Home's question, but the switches drop the devices' multicast answers. A printer added by its Bonjour name shows as offline, and adding a printer finds nothing, while ping and printing by IP still work. The way to have both is to leave IoT out of Device Isolation (ACL) and isolate it with your own switch ACL rules (Settings → Policy Engine → Policy Table → Create New Policy → ACL; type MAC, all switches, the IoT network), in this order:
@@ -32,7 +32,7 @@ For a UniFi gateway (Dream Machine, Cloud Gateway or similar) on a recent Networ
   | 4 | Allow | Any | `01:00:5e:00:00:fb` | mDNS answers |
   | 5 | Block | Any | Any | Device to device |
 
-  The gateway's MAC here is the one it answers with on that network (`arp -n` for the gateway's address, from a device on IoT), which is not the one on its device page. Create the allows first and the block last: with a wrong MAC or a missing broadcast rule, the block takes the whole network off the gateway, and nothing on it gets an address. Straight afterwards, ping a few IoT devices from Home, join a device to the IoT Wi-Fi to prove DHCP, and run the isolation test again. IoT devices will hear each other's announcements but can't connect to each other. ACL rules don't apply between devices plugged into the gateway's own ports. If that isn't possible, add such devices by IP, or put them on a network without isolation (`03-techniques.md`, Home devices).
+  The gateway's MAC here is the one it answers with on that network (`arp -n` for the gateway's address, from a device on IoT), which is not the one on its device page. Create the allows first and the block last: with a wrong MAC or a missing broadcast rule, the block takes the whole network off the gateway, and nothing on it gets an address. Straight afterwards, ping a few IoT devices from Home, join a device to the IoT Wi-Fi to prove DHCP, and run the isolation test again. IoT devices will hear each other's announcements but can't connect to each other. ACL rules don't apply between devices plugged into the gateway's own ports. If that isn't possible, add such devices by IP, or put them on a network without isolation ([`03-techniques.md`](03-techniques.md), Home devices).
 - **mDNS** relay only between Home, IoT and Servers, as needed for casting, printing and file shares.
 - **IGMP snooping** on networks with TVs and cameras.
 
@@ -114,4 +114,4 @@ Updates to UniFi OS, the Network application and device firmware have changed se
 2. Check UPnP, port forwards, region blocking, IPS state, honeypots, alarms, and the SIEM destination.
 3. Read the release notes for anything security-related or any renamed setting.
 
-A Claude skill that does these steps (see `07-workflow.md`) is well worth the hour it takes to write.
+A Claude skill that does these steps (see [`07-workflow.md`](07-workflow.md)) is well worth the hour it takes to write.

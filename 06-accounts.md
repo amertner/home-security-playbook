@@ -1,6 +1,6 @@
 # 6. Accounts: mail, the password manager and the devices that hold them
 
-The accounts in `01-risks.md` are the perimeter the gateway doesn't guard. Two of them unlock the rest: the mailbox that password resets go to, and the password manager. This chapter is what to set on those two, for everyone in the house, and on the phones and computers signed in to them.
+The accounts in [`01-risks.md`](01-risks.md) are the perimeter the gateway doesn't guard. Two of them unlock the rest: the mailbox that password resets go to, and the password manager. This chapter is what to set on those two, for everyone in the house, and on the phones and computers signed in to them.
 
 It assumes the common family arrangement: one person (the admin) runs the mail service for the family's own domain and the password manager's family account, and everyone else has a mailbox and a vault in them. If each person has a separate consumer mailbox instead, there is no admin console, and everything under "The mail service" becomes part of "Each mailbox".
 
@@ -12,7 +12,7 @@ Settings differ by provider and plan, and the consoles change. Treat each item a
 | --- | --- | --- |
 | **Mail** | The domain's DNS records; sign-in policy; which protocols are on; app passwords; where sign-ins may come from; forwarding out of the domain | A password from the password manager; a second factor; recovery routes; a look through sessions, filters and connected apps |
 | **Password manager** | The family account, a second organiser, who recovers whom; shared vaults | A strong account password; their own emergency kit; the app and browser extension on their devices |
-| **Devices** | The settings in `05-devices.md`; kids' devices | A screen lock; updates left on; telling the admin when one is lost |
+| **Devices** | The settings in [`05-devices.md`](05-devices.md); kids' devices | A screen lock; updates left on; telling the admin when one is lost |
 
 The left column is worth doing first: a policy set in the console holds for a family member who never gets round to their own list.
 
@@ -33,7 +33,7 @@ Claude can't see most of this. It can check the domain's public DNS records from
 **Protocols and app passwords**
 - **POP off** for everyone. Nothing current needs it.
 - **IMAP off** for anyone who uses only the provider's own apps and web mail; on per person, with the reason written down, where a mail client needs it.
-- **App passwords off** for the whole organisation if the console allows. If not, list every one with its owner and its use, and revoke the rest. An app password is a full key to the mailbox over IMAP and SMTP with no second factor, and it never expires, so it is the first thing to look for and the last thing to hand out. None on a server, a NAS or a gadget (`03-techniques.md`, "Accounts and secrets").
+- **App passwords off** for the whole organisation if the console allows. If not, list every one with its owner and its use, and revoke the rest. An app password is a full key to the mailbox over IMAP and SMTP with no second factor, and it never expires, so it is the first thing to look for and the last thing to hand out. None on a server, a NAS or a gadget ([`03-techniques.md`](03-techniques.md), "Accounts and secrets").
 - Prefer mail apps that sign in through the provider's own page (OAuth) over ones that store a password.
 
 **Where sign-ins may come from**
@@ -47,7 +47,7 @@ Claude can't see most of this. It can check the domain's public DNS records from
 **The admin role**
 - Two admins, so that one locked-out account doesn't lock out the family; no more than that.
 - The admin console's own sign-in has the strongest factor available, and its recovery codes are in the password manager and on paper.
-- Read the admin audit log and the sign-in report in the monthly review (`08-operating.md`).
+- Read the admin audit log and the sign-in report in the monthly review ([`08-operating.md`](08-operating.md)).
 
 **When someone leaves** (or a child outgrows an address): change the password, sign out all sessions, remove app passwords and forwarding, then decide between an alias on another mailbox and deletion. Other accounts still reset through that address; find them first.
 
@@ -69,7 +69,7 @@ Ten minutes each. Sit with the kids for theirs.
 - A **family account** rather than separate personal ones, so that an organiser can start recovery for a member who forgets their password.
 - **Two organisers.** With one, the organiser's own lockout has no way back.
 - A second factor on every member's account.
-- **The emergency route works end to end.** A printed emergency kit and the account password are not enough if a new device also asks for a second factor, and an authenticator code stored inside the manager only helps on a device that is already signed in. Keep a hardware key, or printed recovery codes, with the kit. Then have the backup person actually sign in (`08-operating.md`, "If you're not there").
+- **The emergency route works end to end.** A printed emergency kit and the account password are not enough if a new device also asks for a second factor, and an authenticator code stored inside the manager only helps on a device that is already signed in. Keep a hardware key, or printed recovery codes, with the kit. Then have the backup person actually sign in ([`08-operating.md`](08-operating.md), "If you're not there").
 - **Shared vaults** for what the family shares (Wi-Fi, streaming, the alarm code), so that nobody sends a password by message. Kids see only the vaults they need.
 - Trusted devices and browser extensions pruned in the quarterly access review.
 
@@ -83,7 +83,7 @@ Ten minutes each. Sit with the kids for theirs.
 
 ## The devices that hold them
 
-A phone or computer signed in to mail and the password manager is a key to both. Platform settings are in `05-devices.md`; this is the minimum for any device that holds either.
+A phone or computer signed in to mail and the password manager is a key to both. Platform settings are in [`05-devices.md`](05-devices.md); this is the minimum for any device that holds either.
 
 - **Screen lock** with a passcode of six digits or more, plus fingerprint or face, and a short auto-lock. A four-digit passcode read over a shoulder, plus the phone, is the whole account.
 - **Automatic updates** on, for the system and the apps.
@@ -92,7 +92,7 @@ A phone or computer signed in to mail and the password manager is a key to both.
 - **Theft protection** where offered (Stolen Device Protection on iPhone), so the passcode alone can't change the account password.
 - **Their own user account** on a shared computer. No family login that everyone knows.
 - **No sign-in on a device you don't own:** a school, work or friend's computer. If it can't be avoided, a private window, and sign that session out from your own device afterwards.
-- **Old devices** signed out and erased before they are sold or handed down (`08-operating.md`, "Removing a device"). A lost one is the same list, done at once.
+- **Old devices** signed out and erased before they are sold or handed down ([`08-operating.md`](08-operating.md), "Removing a device"). A lost one is the same list, done at once.
 
 A device that can no longer be updated shouldn't hold either account.
 

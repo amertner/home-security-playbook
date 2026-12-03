@@ -6,7 +6,7 @@ The settings are the easy part. What made the difference was treating the home n
 
 ## A private git repo as the source of truth
 
-Create it before changing anything (step 0 in `checklist.md`). The first weeks produce the most decisions and the most surprises, and they are only on record if the repo already exists.
+Create it before changing anything (step 0 in [`checklist.md`](checklist.md)). The first weeks produce the most decisions and the most surprises, and they are only on record if the repo already exists.
 
 Suggested layout:
 
@@ -40,7 +40,7 @@ home/                  plain-language docs for the family: how to get on Wi-Fi, 
 
 ## CLAUDE.md: rules and a map
 
-`starter-kit/CLAUDE.template.md` is a template. Claude reads this file at the start of every session, before it knows what the task is, so every line costs attention each time. Keep it to what applies everywhere:
+[`starter-kit/CLAUDE.template.md`](starter-kit/CLAUDE.template.md) is a template. Claude reads this file at the start of every session, before it knows what the task is, so every line costs attention each time. Keep it to what applies everywhere:
 
 - **Working rules** at the top: where things run, least privilege, nothing exposed, who applies destructive changes.
 - **A map:** each system with its address, how Claude reaches it, and the doc to read before touching it.
@@ -73,7 +73,7 @@ The rules that keep it that way:
 - **Done items are deleted,** not ticked. The commit message is the record.
 - **A plan is deleted when its work is finished.** First move what is still true into the area doc. A finished plan left in place gets read as current, and its "to do" lines get raised again.
 - **One home per fact;** everywhere else points to it. Two copies drift, and Claude can't tell which is right.
-- **Review on a schedule** (`08-operating.md`): ask Claude to list what in `CLAUDE.md` could move out, what in the area docs is history, and which done items remain. `starter-kit/prompts.md` has the prompt.
+- **Review on a schedule** ([`08-operating.md`](08-operating.md)): ask Claude to list what in `CLAUDE.md` could move out, what in the area docs is history, and which done items remain. [`starter-kit/prompts.md`](starter-kit/prompts.md) has the prompt.
 
 The trade-off is real: a rule moved out of `CLAUDE.md` is only seen if Claude opens the area doc. That is why the "read first" rule and the map come first, and why the exceptions that audits keep re-raising stay in.
 

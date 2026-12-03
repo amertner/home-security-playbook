@@ -16,7 +16,7 @@ Brand-neutral where possible; Synology specifics noted, since that's what this p
 - Alerts for failed and abnormal logins, auto-block and security advisories, to a push service.
 
 **Shares and file access**
-- Immutable daily snapshots on every share that matters (`03-techniques.md`).
+- Immutable daily snapshots on every share that matters ([`03-techniques.md`](03-techniques.md)).
 - Per-person shares, so one compromised account doesn't reach everyone's files. Review who has write access to the shared ones.
 - SMB2 minimum (SMB1 off), guest access off, encryption on where clients support it.
 - Turn off what isn't used: AFP, FTP, WebDAV, NFS exports, DLNA, vendor relays (QuickConnect).
@@ -35,7 +35,7 @@ Brand-neutral where possible; Synology specifics noted, since that's what this p
 - Update DSM (or equivalent) on a schedule, after reading the release notes, and re-run the config snapshot afterwards.
 
 **Docker**
-- See `03-techniques.md`, "Servers and containers". On Synology: the Docker CLI isn't on the SSH `PATH` (it's under `/var/packages/ContainerManager/`); Container Manager restarts containers it knows about and ignores `depends_on`; and stopping containers through Docker rather than Container Manager triggers "stopped unexpectedly" alerts.
+- See [`03-techniques.md`](03-techniques.md), "Servers and containers". On Synology: the Docker CLI isn't on the SSH `PATH` (it's under `/var/packages/ContainerManager/`); Container Manager restarts containers it knows about and ignores `depends_on`; and stopping containers through Docker rather than Container Manager triggers "stopped unexpectedly" alerts.
 - The NAS firewall usually trusts the whole Docker range. Narrow that to the ports containers really use.
 
 **Backups**
@@ -71,7 +71,7 @@ Brand-neutral where possible; Synology specifics noted, since that's what this p
 
 ## Cameras and doorbells
 
-- On their own network, blocked from the internet and from everything except the console (`04-unifi.md`).
+- On their own network, blocked from the internet and from everything except the console ([`04-unifi.md`](04-unifi.md)).
 - Firmware updated through the console.
 - Accounts on the console per person, least privilege.
 - Think about where cameras point indoors and who can view recordings.
@@ -80,7 +80,7 @@ Brand-neutral where possible; Synology specifics noted, since that's what this p
 
 - Everything that isn't a computer, phone, tablet, media player or server goes on IoT.
 - Before moving each device, note how it's controlled (app over the cloud, or local), so you know whether it needs to reach anything at home.
-- Devices that need the local network (printers, casting targets) work across networks with mDNS relay and a Home → IoT allow, but not on a network whose device isolation drops their discovery answers. Isolate with rules that let mDNS through (`04-unifi.md`); failing that, add them by IP or move them to a Home devices network without isolation (`03-techniques.md`).
+- Devices that need the local network (printers, casting targets) work across networks with mDNS relay and a Home → IoT allow, but not on a network whose device isolation drops their discovery answers. Isolate with rules that let mDNS through ([`04-unifi.md`](04-unifi.md)); failing that, add them by IP or move them to a Home devices network without isolation ([`03-techniques.md`](03-techniques.md)).
 - Replace devices that stop getting updates; there's no hardening a device that doesn't patch.
 - Unidentified devices are findings: identify them from the MAC vendor, DHCP hostname and the traffic they make, or block them.
 

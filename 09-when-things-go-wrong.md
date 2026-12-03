@@ -69,7 +69,7 @@ A login you didn't make, an admin you didn't create, a setting no update explain
 
 Stop the session. Read its transcript for what it ran and what it read. Rotate anything it could have read, undo what it changed, and add the rule that would have prevented it to `CLAUDE.md`. If it had been reading untrusted content (mail, web pages), treat instructions it followed from there as an attack.
 
-A **lost or stolen device** is the removal checklist in `08-operating.md`, done remotely and at once.
+A **lost or stolen device** is the removal checklist in [`08-operating.md`](08-operating.md), done remotely and at once.
 
 ## Afterwards
 
